@@ -1,0 +1,17 @@
+# Foundry
+cache/
+out/
+broadcast/
+
+# Local environment / secrets — never commit
+.env
+*.key
+*-eoa.txt
+deployer-eoa.txt
+*keypair*.json
+*secret*
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
